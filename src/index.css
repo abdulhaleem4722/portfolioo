@@ -95,3 +95,5 @@ html { scroll-behavior: smooth; }
   background: repeating-linear-gradient(#F7F7F2 0 31px, #DCDCD3 31px 32px);
   clip-path: polygon(0 0, 100% 0, 100% calc(100% - 28px), calc(100% - 28px) 100%, 0 100%);
 }
+
+.stamp { opacity: calc(1 - var(--f) * 3); }
