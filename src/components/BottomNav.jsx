@@ -23,20 +23,28 @@ export default function BottomNav() {
 
   return (
     <nav className="fixed bottom-4 left-1/2 z-50 flex -translate-x-1/2 items-center gap-1 rounded-2xl border border-white/15 bg-surface/95 p-1.5 shadow-xl shadow-black/50 backdrop-blur sm:gap-2">
-      {links.map(({ id, label, Icon }) => (
-        <a
-          key={id}
-          href={`#${id}`}
-          aria-label={label}
-          title={label}
-          className={`flex h-10 items-center gap-2 rounded-xl px-2.5 text-sm font-semibold transition sm:h-11 sm:px-3.5 ${
-            active === id ? 'bg-accent text-bg' : 'text-text hover:bg-white/10 hover:text-heading'
-          }`}
-        >
-          <Icon size={19} />
-          {active === id && <span>{label}</span>}
-        </a>
-      ))}
+    {links.map(({ id, label, Icon }) => (
+  <a
+    key={id}
+    href={`#${id}`}
+    aria-label={label}
+    title={label}
+    className={`group flex h-10 items-center rounded-xl px-2.5 text-sm font-semibold transition-colors sm:h-11 sm:px-3.5 ${
+      active === id ? 'bg-accent text-bg' : 'text-text hover:bg-white/10 hover:text-heading'
+    }`}
+  >
+    <Icon size={19} className="shrink-0" />
+    <span
+      className={`overflow-hidden whitespace-nowrap transition-all duration-300 ${
+        active === id
+          ? 'ml-2 max-w-24 opacity-100'
+          : 'max-w-0 opacity-0 group-hover:ml-2 group-hover:max-w-24 group-hover:opacity-100'
+      }`}
+    >
+      {label}
+    </span>
+  </a>
+))}
 
       <a
         href="#contact"
