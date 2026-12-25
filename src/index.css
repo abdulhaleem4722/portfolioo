@@ -44,3 +44,11 @@ html { scroll-behavior: smooth; }
   15% { opacity: 1; }
   100% { transform: translateX(-500px); opacity: 0; }
 }
+
+.satellite { animation: orbit 30s linear infinite; }
+
+@keyframes orbit {
+  from { transform: translate(-160px, 20px) rotate(-8deg); }
+  50% { transform: translate(50vw, -15px) rotate(0deg); }
+  to { transform: translate(100vw, 20px) rotate(8deg); }
+}

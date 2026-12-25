@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { site } from '../data/site'
 import Portrait from './Portrait'
 import Meteors from './Meteors'
+import Satellite from './Satellite'
 // 90 taare, har refresh par same jagah
 const stars = Array.from({ length: 90 }, (_, i) => [
   (i * 61.8) % 100,
@@ -48,6 +49,7 @@ export default function Hero() {
 ))}
 
 <Meteors />
+<Satellite />
 
       {/* Chaand */}
       <div className="absolute inset-x-0 bottom-[20%] flex justify-center" style={move(-15)}>
