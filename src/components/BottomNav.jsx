@@ -1,5 +1,13 @@
 import { useEffect, useState } from 'react'
-import { site } from '../data/site'
+import { Rocket, Fingerprint, Cpu, Blocks, WandSparkles, Send } from 'lucide-react'
+
+const links = [
+  { id: 'home', label: 'Home', Icon: Rocket },
+  { id: 'about', label: 'About', Icon: Fingerprint },
+  { id: 'skills', label: 'Skills', Icon: Cpu },
+  { id: 'projects', label: 'Projects', Icon: Blocks },
+  { id: 'services', label: 'Services', Icon: WandSparkles },
+]
 
 export default function BottomNav() {
   const [active, setActive] = useState('home')
@@ -14,18 +22,32 @@ export default function BottomNav() {
   }, [])
 
   return (
-    <nav className="fixed bottom-4 left-1/2 z-50 flex -translate-x-1/2 gap-1 rounded-full border border-white/10 bg-surface/90 p-1.5 backdrop-blur">
-      {site.links.map(({ label, id }) => (
+    <nav className="fixed bottom-4 left-1/2 z-50 flex -translate-x-1/2 items-center gap-1 rounded-2xl border border-white/15 bg-surface/95 p-1.5 shadow-xl shadow-black/50 backdrop-blur sm:gap-2">
+      {links.map(({ id, label, Icon }) => (
         <a
           key={id}
           href={`#${id}`}
-          className={`rounded-full px-3 py-2 text-sm font-medium transition sm:px-5 ${
-            active === id ? 'bg-accent text-bg' : 'text-text hover:text-heading'
+          aria-label={label}
+          title={label}
+          className={`flex h-10 items-center gap-2 rounded-xl px-2.5 text-sm font-semibold transition sm:h-11 sm:px-3.5 ${
+            active === id ? 'bg-accent text-bg' : 'text-text hover:bg-white/10 hover:text-heading'
           }`}
         >
-          {label}
+          <Icon size={19} />
+          {active === id && <span>{label}</span>}
         </a>
       ))}
+
+      <a
+        href="#contact"
+        aria-label="Contact"
+        className={`flex h-10 items-center gap-2 rounded-xl px-3 text-sm font-semibold transition hover:opacity-85 sm:h-11 sm:px-4 ${
+          active === 'contact' ? 'bg-accent text-bg' : 'bg-heading text-bg'
+        }`}
+      >
+        <Send size={18} />
+        <span className="hidden sm:inline">Contact</span>
+      </a>
     </nav>
   )
 }
