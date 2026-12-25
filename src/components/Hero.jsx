@@ -30,7 +30,7 @@ export default function Hero() {
 
   return (
     <section
-      id="home"
+    
       onMouseMove={parallax}
       className="relative h-svh min-h-[600px] overflow-hidden bg-bg"
     >
@@ -52,7 +52,7 @@ export default function Hero() {
 <Satellite />
 
       {/* Chaand */}
-      <div className="absolute inset-x-0 bottom-[20%] flex justify-center" style={move(-15)}>
+      <div  className="dive-moon absolute inset-x-0 bottom-[20%] flex justify-center" style={move(-15)}>
         <div className="relative aspect-square w-[min(85vw,34rem,68vh)] rounded-full bg-text shadow-[0_0_80px_rgba(209,213,219,0.25)]">
           {craters.map(([x, y, s], i) => (
             <span
@@ -68,7 +68,7 @@ export default function Hero() {
       <svg
         viewBox="0 0 100 100"
         preserveAspectRatio="none"
-        className="absolute bottom-0 h-[30%] w-full border-t border-accent bg-bg stroke-accent"
+      className="dive-ground absolute bottom-0 h-[30%] w-full border-t border-accent bg-bg stroke-accent"
         aria-hidden="true"
       >
         {Array.from({ length: 17 }, (_, i) => i - 8).map((i) => (
@@ -87,7 +87,7 @@ export default function Hero() {
       </svg>
 
       {/* Photo */}
-   <div className="pointer-events-none absolute inset-x-0 bottom-0 flex justify-center">
+<div className="dive-photo pointer-events-none absolute inset-x-0 bottom-0 flex justify-center">
   <Portrait />
 </div>
 
@@ -102,7 +102,7 @@ export default function Hero() {
       </header>
 
       {/* Intro */}
-      <div className="absolute left-6 top-24 z-20 max-w-xs animate-rise md:left-12 lg:top-[32%]">
+      <div className="dive-text absolute left-6 top-24 z-20 max-w-xs animate-rise md:left-12 lg:top-[32%]">
         <h1 className="whitespace-nowrap text-4xl font-bold text-heading lg:text-5xl">{site.name}</h1>
         <p className="mt-2 text-xl font-semibold text-accent">{site.role}</p>
         <p className="mt-3">{site.tagline}</p>
@@ -114,7 +114,7 @@ export default function Hero() {
 </a>
       </div>
 
-      <div className="absolute right-12 top-[38%] z-20 hidden animate-rise text-right [animation-delay:200ms] lg:block">
+     <div className="dive-text absolute right-12 top-[38%] z-20 hidden animate-rise text-right [animation-delay:200ms] lg:block">
         <p><span className="text-accent">●</span> Open to work</p>
         <p className="mt-2">Remote worldwide</p>
       </div>

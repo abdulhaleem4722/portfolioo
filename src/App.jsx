@@ -1,4 +1,4 @@
-import Hero from './components/Hero'
+import MoonDive from './components/MoonDive'
 import About from './components/About'
 import Skills from './components/Skills'
 import Projects from './components/Projects'
@@ -10,7 +10,7 @@ import BottomNav from './components/BottomNav'
 export default function App() {
   return (
     <div className="bg-bg text-text">
-      <Hero />
+    <MoonDive />
       <About />
       <Skills />
       <Projects />

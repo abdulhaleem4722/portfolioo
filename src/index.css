@@ -52,3 +52,16 @@ html { scroll-behavior: smooth; }
   50% { transform: translate(50vw, -15px) rotate(0deg); }
   to { transform: translate(100vw, 20px) rotate(8deg); }
 }
+
+.dive-moon {
+  scale: calc(1 + var(--p, 0) * 0.8);
+  filter: opacity(calc(1 - var(--p, 0) * 1.3));
+}
+.dive-ground { translate: 0 calc(var(--p, 0) * 100%); }
+.dive-photo { transform: translateY(calc(var(--p, 0) * 60vh)); }
+.dive-text { filter: opacity(calc(1 - var(--p, 0) * 2.5)) blur(calc(var(--p, 0) * 8px)); }
+.dive-fade { opacity: calc((var(--p, 0) - 0.4) * 2); }
+
+@media (min-width: 1024px) {
+  .dive-moon { scale: calc(1 + var(--p, 0) * 2); }
+}
