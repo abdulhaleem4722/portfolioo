@@ -58,11 +58,37 @@ html { scroll-behavior: smooth; }
 .dive-photo { transform: translateY(calc(var(--p, 0) * 150vh)); }
 .dive-text { filter: opacity(calc(1 - var(--p, 0) * 4)); }
 .portal { clip-path: circle(calc(var(--q, 0) * 100%) at 50% 50%); }
-.portal-content {
-  scale: calc(0.4 + var(--q, 0) * 0.6);
-  transform: perspective(1000px)
-    rotateY(calc((1 - var(--q, 0)) * -70deg))
-    rotate(calc(-1deg - (1 - var(--q, 0)) * 10deg));
+.portal {
+  --f: clamp(0, var(--e, 0) * 3, 1);      /* flap khulna */
+  --a: clamp(0, var(--e, 0) * 3 - 1, 1);  /* page nikalna */
+  --b: clamp(0, var(--e, 0) * 3 - 2, 1);  /* page bara hona */
+}
+
+.env {
+  --w: min(80vw, 420px);
+  position: absolute;
+  width: var(--w);
+  height: calc(var(--w) * 0.62);
+  left: calc(50% - var(--w) / 2);
+  top: calc(50% - var(--w) * 0.31);
+}
+
+.env-drop {
+  translate: 0 calc(var(--b) * 90vh);
+  opacity: calc(1 - var(--b) * 1.6);
+}
+
+.letter {
+  translate: 0 calc(60px - var(--a) * 200px + var(--b) * 140px);
+  scale: calc(0.35 + var(--b) * 0.65);
+  opacity: calc(var(--f) * 3);
+  clip-path: inset(-20px -20px calc((1 - var(--a)) * 55%) -20px);
+}
+.flap-closed, .flap-open { transform-origin: top; }
+.flap-closed { scale: 1 max(0, 1 - var(--f) * 2); }
+.flap-open {
+  scale: 1 min(0, 1 - var(--f) * 2);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
 }
 
 .paper {
