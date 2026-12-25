@@ -9,8 +9,8 @@ export const highlights = [
 ]
 
 export const skills = {
-  Frontend: ['React', 'JavaScript', 'Tailwind CSS'],
-  Backend: ['Node.js', 'Express', 'REST APIs'],
+  Frontend: ['React', 'JavaScript', 'Tailwind CSS', 'HTML / CSS'],
+  Backend: ['Node.js', 'Express', 'REST APIs', 'CMS'],
   'Database and tools': ['MongoDB', 'Git', 'GitHub'],
 }
 

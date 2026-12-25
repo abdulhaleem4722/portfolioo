@@ -97,3 +97,13 @@ html { scroll-behavior: smooth; }
 }
 
 .stamp { opacity: calc(1 - var(--f) * 3); }
+
+.signal {
+  stroke-dasharray: 14 260;
+  animation: signal 2.5s linear infinite;
+}
+
+@keyframes signal {
+  from { stroke-dashoffset: 274; }
+  to { stroke-dashoffset: 0; }
+}
