@@ -32,3 +32,11 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
   * { animation: none !important; }
 }
+
+.shoot { opacity: 0; animation: shoot 7s linear infinite; }
+
+@keyframes shoot {
+  0% { transform: translateX(0); opacity: 1; }
+  30% { transform: translateX(-110vw); opacity: 0; }
+  100% { transform: translateX(-110vw); opacity: 0; }
+}

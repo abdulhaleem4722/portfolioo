@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { site } from '../data/site'
-
+import Portrait from './Portrait'
 const stars = [
   [8, 18], [18, 9], [29, 24], [40, 7], [59, 6], [71, 14],
   [78, 30], [88, 11], [95, 22], [5, 45], [84, 52], [23, 40],
@@ -38,6 +38,13 @@ export default function Hero() {
           style={{ left: `${x}%`, top: `${y}%`, animationDelay: `${i * 0.3}s` }}
         />
       ))}
+      {[12, 26, 44].map((top, i) => (
+  <span
+    key={top}
+    className="shoot absolute right-0 h-px w-32 bg-gradient-to-r from-accent to-transparent"
+    style={{ top: `${top}%`, animationDelay: `${i * 2.3}s` }}
+  />
+))}
 
       {/* Chaand */}
       <div className="absolute inset-x-0 bottom-[20%] flex justify-center" style={move(-15)}>
@@ -75,23 +82,9 @@ export default function Hero() {
       </svg>
 
       {/* Photo */}
-      <div
-        className="pointer-events-none absolute inset-x-0 bottom-0 flex justify-center"
-        style={move(10)}
-      >
-        {noPhoto ? (
-          <div className="flex h-[40vh] w-60 animate-rise items-center justify-center rounded-t-full border-2 border-accent bg-surface">
-            Your photo
-          </div>
-        ) : (
-          <img
-            src={site.photo}
-            alt={site.name}
-            onError={() => setNoPhoto(true)}
-            className="h-[45vh] max-w-full animate-rise object-contain object-bottom lg:h-[70vh]"
-          />
-        )}
-      </div>
+   <div className="pointer-events-none absolute inset-x-0 bottom-0 flex justify-center">
+  <Portrait />
+</div>
 
       {/* Top bar */}
       <header className="relative z-20 flex items-center justify-between px-6 py-5 md:px-12">
