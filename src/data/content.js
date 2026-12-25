@@ -1,5 +1,12 @@
-export const about =
-  'I am a full stack developer who builds fast, clean and responsive web apps.'
+export const about = [
+  "I'm a full stack developer with 2.5 years of coding experience. I build complete web applications, including custom content management systems (CMS), from interface to database.",
+  "I've completed a number of real-world projects, and I'm keen to explore AI and bring it into the products I build. Coding is both my work and my hobby.",
+]
+export const highlights = [
+  { value: '2.5 years', label: 'Coding experience' },
+  { value: 'BS SE, 3rd year', label: 'Federal University, HITMS' },
+  { value: 'Full stack', label: 'Web apps and CMS' },
+]
 
 export const skills = {
   Frontend: ['React', 'JavaScript', 'Tailwind CSS'],
