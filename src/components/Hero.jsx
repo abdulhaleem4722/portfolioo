@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import { site } from '../data/site'
 import Portrait from './Portrait'
-const stars = [
-  [8, 18], [18, 9], [29, 24], [40, 7], [59, 6], [71, 14],
-  [78, 30], [88, 11], [95, 22], [5, 45], [84, 52], [23, 40],
-]
-
+// 90 taare, har refresh par same jagah
+const stars = Array.from({ length: 90 }, (_, i) => [
+  (i * 61.8) % 100,
+  (i * 37.3 + (i % 7) * 5) % 68,
+  i % 9 === 0 ? 3 : i % 3 === 0 ? 2 : 1,
+])
 const craters = [
   [18, 25, 17], [68, 18, 11], [73, 48, 21], [15, 62, 10],
   [46, 7, 7], [62, 72, 8], [8, 46, 5],
@@ -31,18 +32,17 @@ export default function Hero() {
       onMouseMove={parallax}
       className="relative h-svh min-h-[600px] overflow-hidden bg-bg"
     >
-      {stars.map(([x, y], i) => (
-        <span
-          key={i}
-          className="absolute size-0.5 animate-twinkle rounded-full bg-white"
-          style={{ left: `${x}%`, top: `${y}%`, animationDelay: `${i * 0.3}s` }}
-        />
-      ))}
-      {[12, 26, 44].map((top, i) => (
+    {stars.map(([x, y, size], i) => (
   <span
-    key={top}
-    className="shoot absolute right-0 h-px w-32 bg-gradient-to-r from-accent to-transparent"
-    style={{ top: `${top}%`, animationDelay: `${i * 2.3}s` }}
+    key={i}
+    className="absolute animate-twinkle rounded-full bg-white"
+    style={{
+      left: `${x}%`,
+      top: `${y}%`,
+      width: size,
+      height: size,
+      animationDelay: `${(i % 12) * 0.25}s`,
+    }}
   />
 ))}
 
