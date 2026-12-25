@@ -46,6 +46,16 @@ export default function Hero() {
   />
 ))}
 
+{[
+  [5, 70, 0], [12, 95, 2], [3, 40, 3.5], [30, 100, 5], [18, 60, 6.5],
+].map(([top, left, delay]) => (
+  <span
+    key={delay}
+    className="meteor absolute h-0.5 w-28 rounded-full bg-gradient-to-r from-white to-transparent"
+    style={{ top: `${top}%`, left: `${left}%`, animationDelay: `${delay}s` }}
+  />
+))}
+
       {/* Chaand */}
       <div className="absolute inset-x-0 bottom-[20%] flex justify-center" style={move(-15)}>
         <div className="relative aspect-square w-[min(85vw,34rem,68vh)] rounded-full bg-text shadow-[0_0_80px_rgba(209,213,219,0.25)]">

@@ -33,10 +33,15 @@ html { scroll-behavior: smooth; }
   * { animation: none !important; }
 }
 
-.shoot { opacity: 0; animation: shoot 7s linear infinite; }
+.meteor {
+  opacity: 0;
+  rotate: -35deg;
+  animation: meteor 8s linear infinite;
+}
 
-@keyframes shoot {
-  0% { transform: translateX(0); opacity: 1; }
-  30% { transform: translateX(-110vw); opacity: 0; }
-  100% { transform: translateX(-110vw); opacity: 0; }
+@keyframes meteor {
+  0% { transform: translateX(0); opacity: 0; }
+  3% { opacity: 1; }
+  18% { transform: translateX(-500px); opacity: 0; }
+  100% { transform: translateX(-500px); opacity: 0; }
 }
