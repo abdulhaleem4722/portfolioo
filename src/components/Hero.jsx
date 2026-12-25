@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { site } from '../data/site'
 import Portrait from './Portrait'
+import Meteors from './Meteors'
 // 90 taare, har refresh par same jagah
 const stars = Array.from({ length: 90 }, (_, i) => [
   (i * 61.8) % 100,
@@ -46,15 +47,7 @@ export default function Hero() {
   />
 ))}
 
-{[
-  [5, 70, 0], [12, 95, 2], [3, 40, 3.5], [30, 100, 5], [18, 60, 6.5],
-].map(([top, left, delay]) => (
-  <span
-    key={delay}
-    className="meteor absolute h-0.5 w-28 rounded-full bg-gradient-to-r from-white to-transparent"
-    style={{ top: `${top}%`, left: `${left}%`, animationDelay: `${delay}s` }}
-  />
-))}
+<Meteors />
 
       {/* Chaand */}
       <div className="absolute inset-x-0 bottom-[20%] flex justify-center" style={move(-15)}>
