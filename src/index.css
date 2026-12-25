@@ -58,4 +58,14 @@ html { scroll-behavior: smooth; }
 .dive-photo { transform: translateY(calc(var(--p, 0) * 150vh)); }
 .dive-text { filter: opacity(calc(1 - var(--p, 0) * 4)); }
 .portal { clip-path: circle(calc(var(--q, 0) * 100%) at 50% 50%); }
-.portal-content { scale: calc(0.4 + var(--q, 0) * 0.6); }
+.portal-content {
+  scale: calc(0.4 + var(--q, 0) * 0.6);
+  transform: perspective(1000px)
+    rotateY(calc((1 - var(--q, 0)) * -70deg))
+    rotate(calc(-1deg - (1 - var(--q, 0)) * 10deg));
+}
+
+.paper {
+  background: repeating-linear-gradient(#F7F7F2 0 31px, #DCDCD3 31px 32px);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 28px), calc(100% - 28px) 100%, 0 100%);
+}

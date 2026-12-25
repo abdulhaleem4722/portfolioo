@@ -33,31 +33,36 @@ export default function MoonDive() {
         <Hero />
 
         <div className="portal absolute inset-0 z-40 flex items-center justify-center bg-bg px-6">
-         <div className="portal-content w-full max-w-3xl pb-16 text-center">
-  <h2 className="mb-4 text-3xl font-bold text-heading md:text-5xl">
-    About me<span className="text-accent">.</span>
-  </h2>
+<div className="portal-content relative mb-16 w-full max-w-2xl">
+  {/* tape */}
+  <div className="absolute -top-3 left-1/2 z-10 h-6 w-28 -translate-x-1/2 -rotate-2 bg-accent/90" />
 
-  {about.map((line) => (
-    <p key={line} className="mb-3 text-sm leading-relaxed md:text-lg">{line}</p>
-  ))}
+  <div className="paper px-5 py-7 text-bg shadow-2xl shadow-black md:px-12 md:py-9">
+    <h2 className="mb-3 text-3xl font-extrabold md:text-4xl">
+      <span className="bg-accent px-2">About me</span>
+    </h2>
 
-  <div className="my-5 grid grid-cols-3 gap-2 md:gap-4">
-    {highlights.map((h) => (
-      <div key={h.label} className="rounded-xl border border-white/10 bg-surface p-3">
-        <p className="text-sm font-bold text-accent md:text-xl">{h.value}</p>
-        <p className="mt-1 text-xs">{h.label}</p>
-      </div>
+    {about.map((line) => (
+      <p key={line} className="mb-3 text-sm leading-7 md:text-base md:leading-8">{line}</p>
     ))}
-  </div>
 
-  <a
-    href={site.resume}
-    download
-    className="inline-block rounded-full bg-accent px-6 py-2.5 font-bold text-bg"
-  >
-    Download CV ↓
-  </a>
+    <div className="my-4 grid grid-cols-3 gap-2 border-y-2 border-dashed border-bg/25 py-3 text-center">
+      {highlights.map((h) => (
+        <div key={h.label}>
+          <p className="text-sm font-extrabold md:text-lg">{h.value}</p>
+          <p className="text-xs">{h.label}</p>
+        </div>
+      ))}
+    </div>
+
+    <a
+      href={site.resume}
+      download
+      className="inline-block rounded-full bg-bg px-6 py-2.5 font-bold text-accent"
+    >
+      Download CV ↓
+    </a>
+  </div>
 </div>
         </div>
       </div>
