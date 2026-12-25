@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import Section from './Section'
 import { skills } from '../data/content'
+import MobileBoard from './MobileBoard'
 
 const [front, back, tools] = Object.values(skills)
 
@@ -73,25 +74,7 @@ export default function Skills() {
       </svg>
 
       {/* Mobile: processor aur 2 columns mein chips */}
-      <div className="md:hidden">
-        <div className="mx-auto mb-8 flex size-32 flex-col items-center justify-center rounded-2xl border border-accent bg-surface">
-          <span className="text-3xl font-extrabold text-accent">AH</span>
-          <span className="text-xs text-heading">Full stack</span>
-        </div>
-
-        {Object.entries(skills).map(([group, items]) => (
-          <div key={group} className="mb-6">
-            <h3 className="mb-3 text-sm font-semibold text-accent">{group}</h3>
-            <ul className="grid grid-cols-2 gap-3">
-              {items.map((name) => (
-                <li key={name} className="rounded-xl border border-white/15 bg-surface px-3 py-3 text-center text-sm font-semibold text-heading">
-                  {name}
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </div>
+   <MobileBoard />
     </Section>
   )
 }
