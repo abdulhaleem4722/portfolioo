@@ -101,15 +101,15 @@ export default function Hero() {
 
       {/* Intro */}
       <div className="absolute left-6 top-24 z-20 max-w-xs animate-rise md:left-12 lg:top-[32%]">
-        <h1 className="text-4xl font-bold text-heading lg:text-5xl">{site.name}</h1>
+        <h1 className="whitespace-nowrap text-4xl font-bold text-heading lg:text-5xl">{site.name}</h1>
         <p className="mt-2 text-xl font-semibold text-accent">{site.role}</p>
         <p className="mt-3">{site.tagline}</p>
-        <a
-          href="#projects"
-          className="mt-5 inline-block rounded-full bg-accent px-6 py-3 font-semibold text-bg transition hover:scale-105"
-        >
-          View projects
-        </a>
+       <a
+  href="#projects"
+  className="mt-5 inline-block rounded-full bg-accent px-6 py-3 font-bold text-bg transition hover:scale-105"
+>
+  See my work →
+</a>
       </div>
 
       <div className="absolute right-12 top-[38%] z-20 hidden animate-rise text-right [animation-delay:200ms] lg:block">

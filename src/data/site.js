@@ -1,7 +1,7 @@
 export const site = {
-  name: 'Your Name',
+  name: 'Abdul Haleem',
   role: 'Full stack developer',
-  tagline: 'From idea to live product, end to end.',
+  tagline: 'I turn ideas into fast, reliable web apps.',
   resume: '/resume.pdf',
   photo: '/me.png',
   links: [
