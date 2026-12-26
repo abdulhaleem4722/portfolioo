@@ -121,7 +121,7 @@ export default function Hero() {
     {[
       ['GitHub', site.github, FaGithub],
       ['LinkedIn', site.linkedin, FaLinkedin],
-      ['Email', 'mailto:abdulhaleem47211@gmail.com', FaEnvelope],
+     ['Email', `mailto:${site.email}`, FaEnvelope],
     ].map(([label, url, Icon]) => (
       <a
         key={label}

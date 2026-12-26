@@ -27,9 +27,8 @@ export const services = [
   { title: 'Web apps', text: 'Frontend, backend and database.' },
   { title: 'APIs', text: 'Secure and well structured REST APIs.' },
 ]
-
 export const contact = {
-  email: 'you@example.com',
-  github: '#',
-  linkedin: '#',
+  email: 'abdulhaleem47222@gmail.com',
+  github: 'https://github.com/abdulhaleem4722',
+  linkedin: 'https://www.linkedin.com/in/abdul-haleem-bhayo-895717351',
 }
