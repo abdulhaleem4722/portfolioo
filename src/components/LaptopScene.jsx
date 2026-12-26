@@ -25,8 +25,8 @@ export default function LaptopScene() {
 
   return (
     <div ref={ref} aria-hidden="true" className="relative -mb-[30svh] h-[220svh] motion-reduce:hidden">
-      <div className="sticky top-0 flex h-svh items-center justify-center overflow-hidden">
-        <p className="laptop-title absolute top-[18%] text-2xl font-bold text-heading">
+     <div className="sticky top-0 flex h-svh flex-col items-center justify-center gap-8 overflow-hidden">
+       <p className="laptop-title text-2xl font-bold text-heading">
           Open my toolbox<span className="text-accent">.</span>
         </p>
 
