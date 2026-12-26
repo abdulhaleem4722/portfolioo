@@ -2,6 +2,7 @@ import { useState } from 'react'
 import Section from './Section'
 import { skills } from '../data/content'
 import MobileBoard from './MobileBoard'
+import PowerOn from './PowerOn'
 
 const [front, back, tools] = Object.values(skills)
 
@@ -27,7 +28,8 @@ export default function Skills() {
   return (
     <Section id="skills" title="My skills">
       {/* Desktop: motherboard */}
-      <svg viewBox="0 -30 680 420" className="hidden w-full md:block">
+      <PowerOn total={chips.length}>
+      <svg viewBox="0 -30 680 420"className="mx-auto hidden max-h-[62vh] w-full md:block">
         {chips.map((c, i) => (
           <g key={c.name}>
             <path d={c.path} fill="none" strokeWidth="2" className="stroke-accent"
@@ -75,6 +77,7 @@ export default function Skills() {
 
       {/* Mobile: processor aur 2 columns mein chips */}
    <MobileBoard />
+   </PowerOn>
     </Section>
   )
 }

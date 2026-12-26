@@ -26,7 +26,7 @@ const Trace = ({ d }) => (
 
 export default function MobileBoard() {
   return (
-    <svg viewBox={`0 0 340 ${height}`} className="mx-auto w-full max-w-sm md:hidden">
+    <svg viewBox={`0 0 340 ${height}`} className="mx-auto block h-auto w-full max-w-[340px] md:hidden">
       <Trace d={trunk} />
 
       {/* processor */}

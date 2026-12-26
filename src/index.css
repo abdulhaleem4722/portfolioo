@@ -107,3 +107,13 @@ html { scroll-behavior: smooth; }
   from { stroke-dashoffset: 274; }
   to { stroke-dashoffset: 0; }
 }
+
+
+.laptop { scale: calc(1 + var(--z, 0) * var(--z, 0) * 7); }
+.laptop-lid {
+  transform-origin: bottom;
+  transform: perspective(1200px) rotateX(calc((1 - var(--o, 0)) * -86deg));
+}
+.laptop-code { opacity: calc(var(--o, 0) - var(--z, 0) * 2); }
+.laptop-base { opacity: calc(1 - var(--z, 0) * 2); }
+.laptop-title { opacity: calc(1 - var(--z, 0) * 3); }
