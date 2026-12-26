@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import EditorScreen from './EditorScreen'
 
 const clamp = (n) => Math.min(Math.max(n, 0), 1)
 
@@ -29,13 +30,12 @@ export default function LaptopScene() {
           Open my toolbox<span className="text-accent">.</span>
         </p>
 
-        <div className="laptop relative aspect-[16/10] w-[min(78vw,480px)]">
+        <div className="laptop relative aspect-[16/10] w-[min(86vw,560px)]">
           {/* screen */}
           <div className="laptop-lid absolute inset-0 rounded-t-2xl border-[6px] border-[#333333] bg-bg">
-            <div className="laptop-code flex h-full flex-col items-center justify-center font-mono text-accent">
-              <span className="text-4xl font-extrabold">AH</span>
-              <span className="mt-2 text-sm">&gt; run skills.exe_</span>
-            </div>
+          <div className="laptop-code h-full">
+  <EditorScreen />
+</div>
           </div>
 
           {/* keyboard wala hissa */}

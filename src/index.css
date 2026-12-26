@@ -117,3 +117,11 @@ html { scroll-behavior: smooth; }
 .laptop-code { opacity: calc(var(--o, 0) - var(--z, 0) * 2); }
 .laptop-base { opacity: calc(1 - var(--z, 0) * 2); }
 .laptop-title { opacity: calc(1 - var(--z, 0) * 3); }
+
+
+.type-line { animation: type-line 8s steps(24) infinite both; }
+
+@keyframes type-line {
+  0% { clip-path: inset(0 100% 0 0); }
+  10%, 100% { clip-path: inset(0 0 0 0); }
+}
