@@ -3,7 +3,7 @@ import { site } from '../data/site'
 import Portrait from './Portrait'
 import Meteors from './Meteors'
 import Satellite from './Satellite'
-import { FaGithub, FaLinkedin } from 'react-icons/fa'
+import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa'
 // 90 taare, har refresh par same jagah
 const stars = Array.from({ length: 90 }, (_, i) => [
   (i * 61.8) % 100,
@@ -109,30 +109,34 @@ export default function Hero() {
   <p className="mt-2 text-xl font-semibold text-accent">{site.role}</p>
   <p className="mt-3">{site.tagline}</p>
 
-  <div className="mt-5 flex flex-wrap items-center gap-3">
-    <a
-      href="#projects"
-      className="rounded-full bg-accent px-6 py-3 font-bold text-bg transition hover:scale-105"
-    >
-      See my work →
-    </a>
-
-   {[
-  ['GitHub', site.github, FaGithub],
-  ['LinkedIn', site.linkedin, FaLinkedin],
-].map(([label, url, Icon]) => (
+ <div className="mt-5">
   <a
-    key={label}
-    href={url}
-    target="_blank"
-    rel="noreferrer"
-    className="flex items-center gap-2 rounded-full border border-white/25 px-4 py-2.5 text-sm font-semibold text-heading transition hover:border-accent hover:text-accent"
+    href="#projects"
+    className="inline-block rounded-full bg-accent px-6 py-3 font-bold text-bg transition hover:scale-105"
   >
-    <Icon size={18} />
-    {label}
+    See my work →
   </a>
-))}
+
+  <div className="mt-4 flex gap-3">
+    {[
+      ['GitHub', site.github, FaGithub],
+      ['LinkedIn', site.linkedin, FaLinkedin],
+      ['Email', 'mailto:abdulhaleem47211@gmail.com', FaEnvelope],
+    ].map(([label, url, Icon]) => (
+      <a
+        key={label}
+        href={url}
+        target="_blank"
+        rel="noreferrer"
+        aria-label={label}
+        title={label}
+        className="flex size-11 items-center justify-center rounded-full border border-white/25 text-heading transition hover:border-accent hover:text-accent"
+      >
+        <Icon size={20} />
+      </a>
+    ))}
   </div>
+</div>
 </div>
 
      <div className="dive-text absolute right-12 top-[38%] z-20 hidden animate-rise text-right [animation-delay:200ms] lg:block">
