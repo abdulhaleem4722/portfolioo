@@ -3,6 +3,7 @@ import { site } from '../data/site'
 import Portrait from './Portrait'
 import Meteors from './Meteors'
 import Satellite from './Satellite'
+import { FaGithub, FaLinkedin } from 'react-icons/fa'
 // 90 taare, har refresh par same jagah
 const stars = Array.from({ length: 90 }, (_, i) => [
   (i * 61.8) % 100,
@@ -116,17 +117,21 @@ export default function Hero() {
       See my work →
     </a>
 
-    {[['GitHub', site.github], ['LinkedIn', site.linkedin]].map(([label, url]) => (
-      <a
-        key={label}
-        href={url}
-        target="_blank"
-        rel="noreferrer"
-        className="rounded-full border border-white/25 px-4 py-2.5 text-sm font-semibold text-heading transition hover:border-accent hover:text-accent"
-      >
-        {label} {'↗\uFE0E'}
-      </a>
-    ))}
+   {[
+  ['GitHub', site.github, FaGithub],
+  ['LinkedIn', site.linkedin, FaLinkedin],
+].map(([label, url, Icon]) => (
+  <a
+    key={label}
+    href={url}
+    target="_blank"
+    rel="noreferrer"
+    className="flex items-center gap-2 rounded-full border border-white/25 px-4 py-2.5 text-sm font-semibold text-heading transition hover:border-accent hover:text-accent"
+  >
+    <Icon size={18} />
+    {label}
+  </a>
+))}
   </div>
 </div>
 
