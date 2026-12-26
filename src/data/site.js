@@ -3,6 +3,8 @@ export const site = {
   role: 'Full stack developer',
   tagline: 'I turn ideas into fast, reliable web apps.',
   resume: '/resume.pdf',
+  github: 'https://github.com/abdulhaleem4722',
+linkedin: 'https://www.linkedin.com/in/YOUR-USERNAME',
   photo: '/me.png',
   links: [
     { label: 'Home', id: 'home' },
