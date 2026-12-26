@@ -51,9 +51,11 @@ function ProjectCard({ p }) {
         </ul>
 
         <div className="mt-6 flex gap-3">
-          <a href={p.live} target="_blank" rel="noreferrer" className="rounded-full bg-accent px-5 py-2.5 text-sm font-bold text-bg">
-            Live demo {'↗\uFE0E'}
-          </a>
+         {p.live && (
+  <a href={p.live} target="_blank" rel="noreferrer" className="rounded-full bg-accent px-5 py-2.5 text-sm font-bold text-bg">
+    Live demo {'↗\uFE0E'}
+  </a>
+)}
           <a href={p.code} target="_blank" rel="noreferrer" className="rounded-full border border-white/25 px-5 py-2.5 text-sm font-semibold text-heading hover:border-accent">
             Code {'↗\uFE0E'}
           </a>

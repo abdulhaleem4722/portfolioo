@@ -36,6 +36,27 @@ export const projects = [
     live: 'https://ping-talk-rho.vercel.app',
     code: 'https://github.com/abdulhaleem4722/PingTalk',
   },
+
+    {
+    title: 'Envol Solutions',
+    description: [
+      'A multi-page website for a digital agency offering web, mobile app, marketing, branding and AI automation services.',
+    ],
+    features: [
+      'Home, services, portfolio, pricing, about and contact pages',
+      'Separate detail page for each service',
+      'Contact form powered by Web3Forms',
+      'Tawk.to live chat integration',
+      'FAQ, privacy policy and terms pages',
+    ],
+    tech: ['React', 'React Router', 'Tailwind CSS', 'Vite'],
+    images: [
+      { label: 'Home', src: '/projects/envol-home.png' },
+      { label: 'Services', src: '/projects/envol-services.png' },
+    ],
+    live: 'https://envolsolutions.com/',
+    code: 'https://github.com/abdulhaleem4722/envol-solutions',
+  },
 ]
 
 export const services = [
