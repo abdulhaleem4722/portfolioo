@@ -14,13 +14,17 @@ export const skills = {
   'Database and tools': ['MongoDB', 'Git', 'GitHub'],
 }
 
-export const projects = [1, 2, 3].map((n) => ({
-  title: `Project ${n}`,
-  description: 'Short description of the problem and your solution.',
-  tech: ['React', 'Node.js'],
-  live: '#',
-  code: '#',
-}))
+export const projects = [
+  {
+    title: 'PingTalk',
+    description:
+      'A real-time chat app inspired by WhatsApp, with text, image and voice messages, voice calls, expiring statuses and email OTP signup.',
+    tech: ['React', 'Node.js', 'Express', 'MongoDB', 'Socket.io', 'WebRTC', 'Tailwind CSS'],
+    image: '/projects/pingtalk.png',
+    live: 'https://ping-talk-rho.vercel.app',
+    code: 'https://github.com/abdulhaleem4722/PingTalk',
+  },
+]
 
 export const services = [
   { title: 'Websites', text: 'Responsive business and landing pages.' },
