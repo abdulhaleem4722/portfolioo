@@ -6,6 +6,7 @@ import Contact from './components/Contact'
 import Footer from './components/Footer'
 import BottomNav from './components/BottomNav'
 import LaptopScene from './components/LaptopScene'
+import LaunchScene from './components/LaunchScene'
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
       <MoonDive />
       <LaptopScene />
       <Skills />
+      <LaunchScene />
       <Projects />
       <Services />
       <Contact />

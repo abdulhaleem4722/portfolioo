@@ -125,3 +125,38 @@ html { scroll-behavior: smooth; }
   0% { clip-path: inset(0 100% 0 0); }
   10%, 100% { clip-path: inset(0 0 0 0); }
 }
+
+
+.rocket.go {
+  transform: translateY(-110svh);
+  transition: transform 1.2s cubic-bezier(0.6, 0, 1, 0.6);
+}
+.smoke { animation: smoke 1.2s ease-out forwards; }
+
+@keyframes smoke {
+  0% { scale: 0.3; opacity: 0.7; }
+  100% { scale: 3; opacity: 0; }
+}
+.shake { animation: shake 0.12s linear infinite; }
+.flame { transform-origin: 50px 122px; animation: flame 0.18s ease-in-out infinite alternate; }
+
+@keyframes shake {
+  25% { transform: translateX(2px); }
+  75% { transform: translateX(-2px); }
+}
+@keyframes flame { to { transform: scaleY(0.65); } }
+
+@supports (animation-timeline: view()) {
+  #projects article {
+    animation: card-land linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 80%;
+  }
+  #projects article:nth-child(2) { animation-range: entry 15% entry 95%; }
+  #projects article:nth-child(3) { animation-range: entry 30% entry 110%; }
+}
+
+@keyframes card-land {
+  from { opacity: 0; transform: perspective(900px) translateY(120px) rotateX(-40deg) scale(0.8); }
+  to { opacity: 1; transform: none; }
+}
