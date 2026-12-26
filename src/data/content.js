@@ -9,18 +9,30 @@ export const highlights = [
 ]
 
 export const skills = {
-  Frontend: ['React', 'JavaScript', 'Tailwind CSS', 'HTML / CSS'],
-  Backend: ['Node.js', 'Express', 'REST APIs', 'CMS'],
-  'Database and tools': ['MongoDB', 'Git', 'GitHub'],
+  Frontend: ['React', 'JavaScript', 'Tailwind CSS', 'HTML / CSS', 'WebRTC'],
+  Backend: ['Node.js', 'Express', 'REST APIs', 'Socket.io', 'CMS'],
+  'Database and tools': ['MongoDB', 'Git / GitHub', 'Cloudinary', 'Vercel'],
 }
 
 export const projects = [
   {
     title: 'PingTalk',
-    description:
-      'A real-time chat app inspired by WhatsApp, with text, image and voice messages, voice calls, expiring statuses and email OTP signup.',
-    tech: ['React', 'Node.js', 'Express', 'MongoDB', 'Socket.io', 'WebRTC', 'Tailwind CSS'],
-    image: '/projects/pingtalk.png',
+    description: [
+      'PingTalk is a full stack real-time chat application inspired by WhatsApp, built with the MERN stack, Socket.io and WebRTC.',
+      'Users sign up with a 6-digit email code, then chat in real time, share images and voice notes, post statuses that expire and make one-to-one voice calls.',
+    ],
+    features: [
+      'Email OTP signup with JWT login',
+      'Text, image and voice messages',
+      'Typing indicator, online status and read receipts',
+      'Photo, video and text statuses with viewers list',
+      'Voice calls over WebRTC with call history',
+    ],
+    tech: ['React', 'Node.js', 'Express', 'MongoDB', 'Socket.io', 'WebRTC', 'Tailwind CSS', 'Cloudinary'],
+    images: [
+      { label: 'Chat', src: '/projects/pingtalk.png' },
+      { label: 'Sign up', src: '/projects/pingtalk-signup.png' },
+    ],
     live: 'https://ping-talk-rho.vercel.app',
     code: 'https://github.com/abdulhaleem4722/PingTalk',
   },

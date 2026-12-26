@@ -9,16 +9,16 @@ const [front, back, tools] = Object.values(skills)
 // har chip ki jagah aur processor tak us ki line
 const chips = [
   ...front.map((name, i) => ({
-    name, x: 40, y: 20 + i * 70,
-    path: `M172 ${40 + i * 70}H${215 + i * 8}V${100 + i * 28}H270`,
+    name, x: 40, y: 10 + i * 58,
+    path: `M172 ${30 + i * 58}H${210 + i * 8}V${98 + i * 26}H270`,
   })),
   ...back.map((name, i) => ({
-    name, x: 508, y: 20 + i * 70,
-    path: `M508 ${40 + i * 70}H${465 - i * 8}V${100 + i * 28}H410`,
+    name, x: 508, y: 10 + i * 58,
+    path: `M508 ${30 + i * 58}H${470 - i * 8}V${98 + i * 26}H410`,
   })),
   ...tools.map((name, i) => ({
-    name, x: 124 + i * 150, y: 315,
-    path: `M${190 + i * 150} 315V290H${310 + i * 30}V225`,
+    name, x: 46 + i * 152, y: 315,
+    path: `M${112 + i * 152} 315V${i === 0 || i === 3 ? 302 : 292}H${295 + i * 30}V225`,
   })),
 ]
 
