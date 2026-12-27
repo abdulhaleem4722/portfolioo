@@ -57,6 +57,26 @@ export const projects = [
     live: 'https://envolsolutions.com/',
     code: 'https://github.com/abdulhaleem4722/envol-solutions',
   },
+    {
+    title: 'PortfolioForge',
+    description: [
+      'A portfolio builder for developers: fill in your details, watch a live preview and download the finished site as a single HTML file.',
+    ],
+    features: [
+      'Live preview while typing',
+      'Three templates: Modern, Developer and Executive',
+      'Photo and project image upload',
+      'Progress saved automatically in the browser',
+      'One-click HTML download',
+    ],
+    tech: ['React', 'React Router', 'Tailwind CSS', 'Vite', 'Local Storage'],
+    images: [
+      { label: 'Builder', src: '/projects/forge-builder.png' },
+      { label: 'Preview', src: '/projects/forge-preview.png' },
+    ],
+    live: 'https://portfolio-forge-iota.vercel.app/', 
+    code: 'https://github.com/abdulhaleem4722/PortfolioForge',
+  },
 ]
 
 export const services = [
