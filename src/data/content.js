@@ -80,9 +80,17 @@ export const projects = [
 ]
 
 export const services = [
-  { title: 'Websites', text: 'Responsive business and landing pages.' },
-  { title: 'Web apps', text: 'Frontend, backend and database.' },
-  { title: 'APIs', text: 'Secure and well structured REST APIs.' },
+  { title: 'Business websites', text: 'Company sites, landing pages and portfolios.' },
+  { title: 'E-commerce', text: 'Online stores with cart, checkout and payments.' },
+  { title: 'Dashboards and admin panels', text: 'Custom CMS, reports and inventory.' },
+  { title: 'Management systems', text: 'Software for schools, clinics, hostels and cafes.' },
+  { title: 'Real-time apps', text: 'Chat, notifications and live tracking.' },
+  { title: 'Booking systems', text: 'Appointments, hotel and ticket booking.' },
+  { title: 'Social apps', text: 'Profiles, posts, comments and follows.' },
+  { title: 'Learning platforms', text: 'Courses, quizzes and student progress.' },
+  { title: 'SaaS products', text: 'Subscription tools, CRM and invoicing.' },
+  { title: 'APIs and integrations', text: 'Mobile backends, payments, email and maps.' },
+  { title: 'AI features', text: 'Chatbots, summaries and smart search.' },
 ]
 export const contact = {
   email: 'abdulhaleem47222@gmail.com',
