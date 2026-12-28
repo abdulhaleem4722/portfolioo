@@ -51,29 +51,31 @@ function ProjectCard({ p }) {
           ))}
         </ul>
 
-       <div className="mt-6 flex flex-wrap gap-3">
-  {p.live && (
-    <a
-      href={p.live}
-      target="_blank"
-      rel="noreferrer"
-      className="flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-bold text-bg transition hover:scale-105"
-    >
-      <FaGlobe size={16} />
-      Live demo
-    </a>
-  )}
+        <div className="mt-6 flex flex-wrap gap-3">
+          {p.live && (
+            <a
+              href={p.live}
+              target="_blank"
+              rel="noreferrer"
+              className="flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-bold text-bg transition hover:scale-105"
+            >
+              <FaGlobe size={16} />
+              Live demo
+            </a>
+          )}
 
-  <a
-    href={p.code}
-    target="_blank"
-    rel="noreferrer"
-    className="flex items-center gap-2 rounded-full border border-white/25 px-5 py-2.5 text-sm font-semibold text-heading transition hover:border-accent hover:text-accent"
-  >
-    <FaGithub size={16} />
-    Code
-  </a>
-</div>
+          {p.code && (
+            <a
+              href={p.code}
+              target="_blank"
+              rel="noreferrer"
+              className="flex items-center gap-2 rounded-full border border-white/25 px-5 py-2.5 text-sm font-semibold text-heading transition hover:border-accent hover:text-accent"
+            >
+              <FaGithub size={16} />
+              Code
+            </a>
+          )}
+        </div>
       </div>
     </article>
   )

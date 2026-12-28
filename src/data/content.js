@@ -57,6 +57,28 @@ export const projects = [
     live: 'https://envolsolutions.com/',
     code: 'https://github.com/abdulhaleem4722/envol-solutions',
   },
+
+    {
+    title: 'Kashif SEO Expert',
+    description: [
+      'A paid client project: a website for a freelance SEO specialist, built with React with a CMS for managing its content.',
+    ],
+    features: [
+      'Services, skills and tools sections',
+      'Case studies and client testimonials',
+      'FAQ section',
+      'Contact form and WhatsApp link',
+      'CMS for content updates',
+            'SEO blog with categories',
+    ],
+    tech: ['React', 'CMS'],
+       images: [
+      { label: 'Home', src: '/projects/kashif-home.png' },
+      { label: 'Blog', src: '/projects/kashif-blog.png' },
+    ],
+    live: 'https://kashifseoexpert.com/',
+    code: '',
+  },
     {
     title: 'PortfolioForge',
     description: [
