@@ -39,8 +39,8 @@ export const projects = [
 
     {
     title: 'Envol Solutions',
-    description: [
-      'A multi-page website for a digital agency offering web, mobile app, marketing, branding and AI automation services.',
+       description: [
+      'A paid project: a multi-page website for a digital agency, built from design to development. I continue to work with the team remotely on a project basis as a full stack developer.',
     ],
     features: [
       'Home, services, portfolio, pricing, about and contact pages',
