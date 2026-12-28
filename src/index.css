@@ -174,3 +174,15 @@ html { scroll-behavior: smooth; }
   15%, 85% { opacity: 1; }
   to { offset-distance: 100%; opacity: 0; }
 }
+
+.river-back { animation: river-flow 30s linear infinite; }
+.river-mid { animation: river-flow 18s linear infinite reverse; }
+.river-front { animation: river-flow 11s linear infinite; }
+.river-boat { left: 20%; animation: river-sail 20s linear infinite; }
+.river-bob { animation: river-bob 2.4s ease-in-out infinite; }
+.river-glint { animation: river-glint 3s ease-in-out infinite; }
+
+@keyframes river-flow { to { transform: translateX(-50%); } }
+@keyframes river-sail { from { left: -60px; } to { left: calc(100% + 16px); } }
+@keyframes river-bob { 50% { transform: translateY(-7px) rotate(4deg); } }
+@keyframes river-glint { 50% { opacity: 0.2; } }
