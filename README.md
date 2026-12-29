@@ -1,16 +1,77 @@
-# React + Vite
+# Abdul Haleem | Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal portfolio of **Abdul Haleem**, a full stack developer from Hyderabad, Pakistan.
 
-Currently, two official plugins are available:
+**Live site:** https://abdulhaleem.site/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Highlights
 
-## React Compiler
+The site is designed as a scrolling journey:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Night sky hero** with a moon, twinkling stars, shooting stars and a satellite
+- **Moon dive** transition that opens an envelope with the About section
+- **Laptop scene** with a code editor
+- **Skills** drawn as a motherboard circuit
+- **Rocket launch** that leads into the Projects section
+- **Projects** with screenshots, live demos and code links
+- **Services** and a working **contact form**
+- **River footer** with flowing waves and a sailing boat
+- Responsive layout with a bottom navigation bar
 
-## Expanding the Oxlint configuration
+## Tech stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- [React](https://react.dev/) 19
+- [Vite](https://vite.dev/)
+- [Tailwind CSS](https://tailwindcss.com/) v4
+- [Lucide](https://lucide.dev/) and [React Icons](https://react-icons.github.io/react-icons/)
+- [Web3Forms](https://web3forms.com/) for the contact form
+- [Vercel](https://vercel.com/) for hosting
+
+## Getting started
+
+You need [Node.js](https://nodejs.org/) 20.19+ or 22.12+.
+
+```bash
+git clone https://github.com/abdulhaleem4722/portfolioo.git
+cd portfolioo
+npm install
+npm run dev
+```
+
+Then open the local address shown in the terminal (usually http://localhost:5173).
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Check the code with Oxlint |
+
+## Project structure
+
+```
+public/            Photo, resume and project screenshots
+src/
+  components/      Page sections and animations
+  data/
+    content.js     About, skills, projects, services and contact details
+    site.js        Name, tagline and links
+  App.jsx          Page layout
+  index.css        Theme colors and animations
+```
+
+## Using this code
+
+To reuse the structure for your own site:
+
+1. Update `src/data/site.js` and `src/data/content.js`.
+2. Replace `public/me.png`, `public/resume.pdf` and the images in `public/projects/`.
+3. Create your own access key at [Web3Forms](https://web3forms.com/) and set `ACCESS_KEY` in `src/components/Contact.jsx`.
+
+Please do not reuse my personal details, photo, resume or project screenshots.
+
+## Contact
+
+- **Email:** abdulhaleem47222@gmail.com
+- **LinkedIn:** [Abdul Haleem](https://www.linkedin.com/in/abdul-haleem-bhayo-895717351)
+- **GitHub:** [abdulhaleem4722](https://github.com/abdulhaleem4722)
