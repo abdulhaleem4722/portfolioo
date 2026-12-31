@@ -130,7 +130,7 @@ export default function Hero() {
         rel="noreferrer"
         aria-label={label}
         title={label}
-        className="flex size-11 items-center justify-center rounded-full border border-white/25 text-heading transition hover:border-accent hover:text-accent"
+className="flex size-11 items-center justify-center rounded-full border border-accent/50 bg-bg text-heading shadow-lg transition hover:border-accent hover:text-accent"
       >
         <Icon size={20} />
       </a>
