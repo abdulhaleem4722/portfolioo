@@ -7,6 +7,7 @@ import Footer from './components/Footer'
 import BottomNav from './components/BottomNav'
 import LaptopScene from './components/LaptopScene'
 import LaunchScene from './components/LaunchScene'
+import { Analytics } from '@vercel/analytics/react'
 
 export default function App() {
   return (
@@ -20,6 +21,7 @@ export default function App() {
       <Contact />
       <Footer />
       <BottomNav />
+            <Analytics />
     </div>
   )
 }
